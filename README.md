@@ -37,12 +37,6 @@ Use these accounts to explore the app without registering:
 
 ---
 
-## 🚀 Live Demo
-
-> _Coming soon — deploy instructions in [Deployment](#-deployment) section._
-
----
-
 ## ✨ Features
 
 ### ✅ Core Requirements (Assessment Spec)
@@ -374,21 +368,6 @@ npm run build
 
 ---
 
-## 🚀 Deployment
-
-### Backend (Render / Railway / Fly.io)
-
-1. Push code to GitHub
-2. Connect repository to your hosting provider
-3. Set environment variables in the hosting dashboard
-4. Provision a MySQL database (e.g., PlanetScale, Aiven, ClearDB)
-5. Run `database/schema.sql` on the production database
-
-### Frontend (Vercel / Netlify)
-
-1. Update `vite.config.js` proxy target to production API URL
-2. Build: `cd frontend && npm run build`
-3. Deploy the `dist/` folder
 
 ---
 
@@ -442,7 +421,6 @@ Updated README with documentation
 ---
 
 <div align="center">
-  <p>Built with ❤️ for the o2h Full Stack Developer Assessment</p>
   <p>
     <sub>React · Node.js · Express · MySQL · JWT · Framer Motion · Three.js · Recharts</sub>
   </p>
