@@ -386,21 +386,7 @@ npm run build
 
 ---
 
-## 📝 Commit History (Recommended)
 
-```
-Initial project setup
-Implemented task APIs
-Added React Dashboard
-Integrated frontend with backend
-Added JWT authentication
-Added role-based access control
-Added analytics dashboard
-Added drag-and-drop Kanban board
-Added due dates and overdue tracking
-Added keyboard shortcuts
-Updated README with documentation
-```
 
 ---
 
